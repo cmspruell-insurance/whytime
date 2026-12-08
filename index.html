@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Time! — Kids' Question-and-Answer Cartoon Adventures in Wonder Hollow</title>
+<meta name="description" content="Why Time! is a kids' cartoon where the Why Pack — Doc, Pip, Marble, Bo, Wren, Lord Muddle and Pru — chase down the answers to big questions in Wonder Hollow. Watch every episode and Short here, or on YouTube.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❓</text></svg>">
+<meta property="og:title" content="Why Time! — Every Question Deserves a Real Answer">
+<meta property="og:description" content="Cartoon adventures in Wonder Hollow: the Why Pack answers kids' biggest questions — completely, honestly, and with a lot of heart.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://whytime.goldtouchstudio.com/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FFF7E8;
+    --paper:#FFFDF7;
+    --ink:#2E2A26;
+    --ink-soft:#75665A;
+    --forest:#1F7A5C;
+    --forest-dark:#14563F;
+    --forest-soft:#DFF2E8;
+    --gold:#E9A820;
+    --gold-dark:#B97F0E;
+    --gold-soft:#FBEED3;
+    --berry:#D95D7B;
+    --berry-soft:#FBE0E8;
+    --sky:#5B9BD5;
+    --sky-soft:#E2EEF9;
+    --line:#F0E2CB;
+    --shadow:0 10px 30px rgba(46,42,38,.10);
+    --shadow-lg:0 22px 50px rgba(46,42,38,.18);
+    --r:22px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;
+    background:
+      radial-gradient(ellipse 700px 340px at 85% -60px, rgba(233,168,32,.18), transparent 70%),
+      radial-gradient(ellipse 620px 320px at 8% 240px, rgba(31,122,92,.13), transparent 70%),
+      radial-gradient(ellipse 560px 300px at 95% 1100px, rgba(91,155,213,.14), transparent 70%),
+      var(--cream);
+    color:var(--ink);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.15;font-weight:900;letter-spacing:-.01em;color:var(--ink)}
+  h2{font-size:clamp(1.7rem,4.5vw,2.5rem);text-align:center;margin-bottom:.35em}
+  .sub{text-align:center;max-width:640px;margin:0 auto 2.2em;color:var(--ink-soft);font-size:1.07rem}
+  section{padding:54px 0}
+  .btn{display:inline-block;background:#E4573D;color:#FFF8EC;font-weight:900;
+    padding:15px 32px;border-radius:999px;text-decoration:none;font-size:1.08rem;
+    box-shadow:0 8px 22px rgba(228,87,61,.40);transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(228,87,61,.46)}
+  .btn:active{background:#C2432B}
+  .btn.forest{background:var(--forest);box-shadow:0 8px 22px rgba(31,122,92,.38)}
+  .btn.forest:active{background:var(--forest-dark)}
+  /* header */
+  header{padding:12px 0 2px}
+  .nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:9px;font-weight:900;font-size:1.3rem;color:var(--ink);text-decoration:none}
+  .logo .mark{width:36px;height:36px;border-radius:12px;font-size:1.15rem;
+    background:linear-gradient(135deg,var(--gold),var(--forest));
+    display:grid;place-items:center;box-shadow:var(--shadow)}
+  .nav .links{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .nav .links a{font-weight:800;color:var(--forest-dark);text-decoration:none;
+    padding:8px 13px;border-radius:999px;font-size:.98rem}
+  .nav .links a:hover{background:var(--forest-soft)}
+  .nav .links a.yt{background:#E4573D;color:#FFF8EC}
+  .nav .links a.yt:hover{background:#C2432B}
+  /* hero */
+  .hero{text-align:center;padding:42px 0 8px}
+  .hero .pill{display:inline-flex;align-items:center;gap:8px;background:var(--forest);
+    color:#FFF8EC;font-weight:900;font-size:.83rem;letter-spacing:.08em;text-transform:uppercase;
+    padding:8px 18px;border-radius:999px;margin-bottom:20px;box-shadow:0 6px 16px rgba(31,122,92,.35)}
+  .hero .pill .dot{width:9px;height:9px;border-radius:50%;background:var(--gold)}
+  .hero h1{font-size:clamp(2.6rem,7.5vw,4.4rem);max-width:840px;margin:0 auto .3em}
+  .hero h1 .hl{color:var(--forest)}
+  .hero h1 .hl2{color:var(--gold-dark)}
+  .hero p.lede{font-size:clamp(1.05rem,2.6vw,1.3rem);color:var(--ink-soft);
+    max-width:660px;margin:0 auto 1.6em}
+  .hero p.lede b{color:var(--ink)}
+  .cta-note{text-align:center;font-size:.97rem;color:var(--ink-soft);margin-top:14px}
+  /* video cards */
+  .ep-grid{display:grid;gap:20px}
+  @media(min-width:720px){.ep-grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .video{position:relative;width:100%;aspect-ratio:16/9;background:#14231D}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .card .body{padding:16px 20px 19px}
+  .card .ep-no{display:inline-block;font-weight:900;font-size:.78rem;letter-spacing:.07em;
+    text-transform:uppercase;color:var(--forest-dark);background:var(--forest-soft);
+    padding:4px 11px;border-radius:999px;margin-bottom:8px}
+  .card h3{font-size:1.18rem;margin-bottom:4px}
+  .card p{color:var(--ink-soft);font-size:.99rem}
+  /* shorts */
+  .shorts-grid{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+  @media(min-width:640px){.shorts-grid{grid-template-columns:repeat(3,1fr)}}
+  @media(min-width:960px){.shorts-grid{grid-template-columns:repeat(4,1fr)}}
+  .short .video{aspect-ratio:9/16}
+  .short .body{padding:12px 15px 15px}
+  .short h3{font-size:.99rem}
+  /* pack */
+  .pack-grid{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+  @media(min-width:760px){.pack-grid{grid-template-columns:repeat(3,1fr)}}
+  @media(min-width:1000px){.pack-grid{grid-template-columns:repeat(4,1fr)}}
+  .mate{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+    padding:22px 18px 18px;text-align:center;box-shadow:var(--shadow)}
+  .mate .face{width:74px;height:74px;border-radius:50%;margin:0 auto 12px;
+    display:grid;place-items:center;font-size:2.15rem;box-shadow:inset 0 -6px 14px rgba(0,0,0,.08)}
+  .mate h3{font-size:1.12rem;margin-bottom:3px}
+  .mate .role{font-weight:900;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:7px}
+  .mate p{color:var(--ink-soft);font-size:.95rem}
+  /* parents band */
+  .band{background:linear-gradient(135deg,var(--forest) 0%,var(--forest-dark) 100%);
+    border-radius:30px;padding:42px 32px 38px;box-shadow:var(--shadow-lg);text-align:center;
+    position:relative;overflow:hidden}
+  .band:before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;
+    background:rgba(233,168,32,.20);top:-160px;right:-100px}
+  .band:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;
+    background:rgba(91,155,213,.18);bottom:-140px;left:-70px}
+  .band h2{color:#FFF8EC;position:relative;z-index:1}
+  .band p{color:#D8EFE2;max-width:620px;margin:0 auto 1.5em;font-size:1.06rem;position:relative;z-index:1}
+  .band .btn{position:relative;z-index:1}
+  /* footer */
+  footer{padding:26px 0 34px;text-align:center;color:var(--ink-soft);font-size:.92rem}
+  footer .flogo{font-weight:900;color:var(--ink);font-size:1.05rem;margin-bottom:4px}
+  footer a{color:var(--forest-dark);font-weight:800;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="mark">❓</span> Why Time!</a>
+    <nav class="links">
+      <a href="#episodes">Episodes</a>
+      <a href="#shorts">Shorts</a>
+      <a href="#pack">Meet the Pack</a>
+      <a class="yt" href="https://www.youtube.com/@TheWhyPack" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="wrap hero">
+    <span class="pill"><span class="dot"></span> Wonder Hollow presents</span>
+    <h1>Every question deserves <span class="hl">a real answer</span> — <span class="hl2">completely.</span></h1>
+    <p class="lede">In Wonder Hollow, one small question can start a whole adventure. Join <b>Doc, Pip, Marble, Bo, Wren</b> — and the ever-scheming <b>Lord Muddle</b> — as the Why Pack chases down the answers to the biggest questions kids ask.</p>
+    <a class="btn" href="https://www.youtube.com/@TheWhyPack" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+    <p class="cta-note">New episodes arrive every <b>Tuesday</b> and <b>Friday</b> — plus quick one-minute Shorts in between.</p>
+  </div>
+
+  <!-- EPISODES -->
+  <section id="episodes">
+    <div class="wrap">
+      <h2>Full Episodes</h2>
+      <p class="sub">Seven complete adventures. Pick a question — the Pack will not stop until it is answered all the way.</p>
+      <div class="ep-grid">
+
+        <article class="card">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VB01AQfxM1w" title="Episode 1 — Why Can't You Hold Your Breath Forever?" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body">
+            <span class="ep-no">Episode 1</span>
+            <h3>Why Can't You Hold Your Breath Forever?</h3>
+            <p>Pip is sure he can hold his breath forever. Doc shows him the body's built-in alarm — and why it always wins.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Jj6YUiY7RlE" title="Episode 2 — What Happens to a Dollar After You Spend It?" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body">
+            <span class="ep-no">Episode 2</span>
+            <h3>What Happens to a Dollar After You Spend It?</h3>
+            <p>Spend a dollar and it does not disappear — it goes on a journey. The Pack follows one dollar through the whole town.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pAYhXgh8aoY" title="Episode 3 — Why Do Your Legs Turn to Jelly After a Flip?" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body">
+            <span class="ep-no">Episode 3</span>
+            <h3>Why Do Your Legs Turn to Jelly After a Flip?</h3>
+            <p>One giant flip later, Pip's legs will not work. The answer is hiding in a tiny spirit level inside his ears.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/FGdWBH6H6cY" title="Episode 4 — Can a Paper Bridge Hold a Toy Car?" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body">
+            <span class="ep-no">Episode 4</span>
+            <h3>Can a Paper Bridge Hold a Toy Car?</h3>
+            <p>Lord Muddle says paper is far too weak. Bo takes the bet — with one sheet, some pleats, tubes and triangles.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/sy_e7xW95R0" title="Episode 5 — The Fox Who Said Sorry Last" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body">
+            <span class="ep-no">Episode 5</span>
+            <h3>The Fox Who Said Sorry Last</h3>
+            <p>The quiet one. Pip cheats at the Berry-Picking Contest — and learns that a gift can never say sorry for you.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/74g3OnpTB1A" title="Episode 6 — Why Does the Moon Follow Your Car?" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body">
+            <span class="ep-no">Episode 6</span>
+            <h3>Why Does the Moon Follow Your Car?</h3>
+            <p>The moon seems to follow everyone home. The Pack discovers why faraway things barely seem to move at all.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/9W39_hUqXt4" title="Episode 7 — The Kids Who Rode Horses Across America" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body">
+            <span class="ep-no">Episode 7</span>
+            <h3>The Kids Who Rode Horses Across America</h3>
+            <p>The Pack rides with the young riders of the Pony Express — and Doc shares a piece of his own story at last.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SHORTS -->
+  <section id="shorts">
+    <div class="wrap">
+      <h2>Why Time! Shorts</h2>
+      <p class="sub">One-minute wonders — the best moments, the silliest bets, and answers that fit between breakfast and the school bus.</p>
+      <div class="shorts-grid">
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/hLktcYSB5N0" title="Why Time! Short — from Episode 1" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>The First Wonder — from Episode 1</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8Z_4ZfoDra8" title="The Great Breath-Jar Chase!" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>The Great Breath-Jar Chase!</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/I0F5SZfdwxs" title="The Breath Census Goes Wrong" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>The Breath Census Goes Wrong</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/fmXSMUiJo40" title="Why Time! Short — from Episode 2" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>A Dollar's Big Day — from Episode 2</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ZKolJhw2bpk" title="Can One Dollar Do Two Jobs at Once?" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>Can One Dollar Do Two Jobs at Once?</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/R9UsoVqof5U" title="Why Can't We Just Print More Dollars?" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>Why Can't We Just Print More Dollars?</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/iCK4HgzQIhw" title="Pip's Cartwheel Catastrophe!" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>Pip's Cartwheel Catastrophe!</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/LHn_jvbxY-Y" title="The Spirit Level Inside Your Ears" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>The Spirit Level Inside Your Ears</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/NTjM23STV7M" title="One Still Thing — The Sundown Crossing" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>One Still Thing — The Sundown Crossing</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/R1uSt_QLdXw" title="One Sheet of Paper vs. a Toy Car!" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>One Sheet of Paper vs. a Toy Car!</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_kKIFxf1rwo" title="FIVE Cars on One Sheet of Paper?!" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>FIVE Cars on One Sheet of Paper?!</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Owka5wQ3Ca8" title="Can Paper Hold a PERSON?" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>Can Paper Hold a PERSON?</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/T8gz4d3zbbc" title="The Fox Who Said Sorry Last — Short, Part 1" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>The Fox Who Said Sorry Last — Part 1</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/2gK2_xUqviw" title="The Fox Who Said Sorry Last — Short, Part 2" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>The Fox Who Said Sorry Last — Part 2</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/bHqAAMCBCY0" title="The Fox Who Said Sorry Last — Short, Part 3" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>The Fox Who Said Sorry Last — Part 3</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/rBET3-1bfKQ" title="Every Sorry Had a But" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>Every Sorry Had a “But”</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/iA-fn2WjDns" title="The Words Did It" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>The Words Did It</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/41W3xfZwWwg" title="Why Does the Moon Follow Your Car? — Short" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>Why Does the Moon Follow Your Car?</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yibvhxGuQ-M" title="Why Does Your Thumb Jump?" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>Why Does Your Thumb Jump?</h3></div>
+        </article>
+
+        <article class="card short">
+          <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/LHx8uMTK5cI" title="The Moon Is a Cookie? Phases, Explained" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="body"><h3>The Moon Is a Cookie? Phases, Explained</h3></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MEET THE PACK -->
+  <section id="pack">
+    <div class="wrap">
+      <h2>Meet the Pack</h2>
+      <p class="sub">Seven friends, one hollow, and an endless supply of questions.</p>
+      <div class="pack-grid">
+
+        <div class="mate">
+          <div class="face" style="background:var(--gold-soft)">🐕</div>
+          <h3>Doc</h3>
+          <div class="role" style="color:var(--gold-dark)">The Teacher</div>
+          <p>A golden retriever whose borrowed eyes look carefully. Doc never hands out an answer the Pack can discover for itself.</p>
+        </div>
+
+        <div class="mate">
+          <div class="face" style="background:var(--berry-soft)">🦊</div>
+          <h3>Pip</h3>
+          <div class="role" style="color:var(--berry)">The Asker</div>
+          <p>A red fox with a hundred questions before breakfast. If anyone is wondering it, Pip is already asking it — loudly.</p>
+        </div>
+
+        <div class="mate">
+          <div class="face" style="background:var(--sky-soft)">🐱</div>
+          <h3>Marble</h3>
+          <div class="role" style="color:var(--sky)">The How-Seer</div>
+          <p>A tabby cat who can see how things work — the hidden path of light, weight and motion inside every mystery.</p>
+        </div>
+
+        <div class="mate">
+          <div class="face" style="background:var(--gold-soft)">🦝</div>
+          <h3>Bo</h3>
+          <div class="role" style="color:var(--gold-dark)">The Builder</div>
+          <p>A raccoon with one famous orange glove. Bo will build it, bet on it, and rebuild it better when it folds.</p>
+        </div>
+
+        <div class="mate">
+          <div class="face" style="background:var(--forest-soft)">🐦</div>
+          <h3>Wren</h3>
+          <div class="role" style="color:var(--forest-dark)">The Swift</div>
+          <p>A cactus wren — small, quick and fearless. Keeper of the berry patch and first to spot what everyone else missed.</p>
+        </div>
+
+        <div class="mate">
+          <div class="face" style="background:var(--sky-soft)">🦉</div>
+          <h3>Lord Muddle</h3>
+          <div class="role" style="color:var(--sky)">The Schemer</div>
+          <p>An owl with grand schemes and grander words, foiled by facts again — every single time. He would never admit how much he learns.</p>
+        </div>
+
+        <div class="mate">
+          <div class="face" style="background:var(--berry-soft)">🦔</div>
+          <h3>Pru</h3>
+          <div class="role" style="color:var(--berry)">The Newest Friend</div>
+          <p>A hedgehog, small and brave, who joined the Pack on the Pony Express trail and stayed for the questions.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PARENTS BAND -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <h2>For Grown-Ups</h2>
+        <p>Why Time! was made for curious kids — and for the parents who want a channel they can hand over without hovering. Every episode takes one plain question and answers it completely, kindly, and honestly. No cliffhanger tricks, no empty noise — just wonder, working.</p>
+        <a class="btn" href="https://www.youtube.com/@TheWhyPack" target="_blank" rel="noopener">▶ Visit the Channel</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="flogo">❓ Why Time!</div>
+    <p>New episodes every Tuesday &amp; Friday · <a href="https://www.youtube.com/@TheWhyPack" target="_blank" rel="noopener">youtube.com/@TheWhyPack</a></p>
+    <p>A Goldtouch Studio cartoon · Made with wonder in Wonder Hollow</p>
+  </div>
+</footer>
+
+</body>
+</html>
