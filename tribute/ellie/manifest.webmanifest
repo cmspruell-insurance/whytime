@@ -1,0 +1,16 @@
+{
+  "name": "In Loving Memory of Eleanor Mae Thompson",
+  "short_name": "Eleanor\u2019s Tribute",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#faf6ec",
+  "theme_color": "#17233a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
